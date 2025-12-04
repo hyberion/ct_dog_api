@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 Name That Breed! - Dog API Quiz</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 Name That Breed! 🐕</h1>
+            <p class="tagline">Think you know your Poodles from your Doodles?*</p>
+        </header>
+
+        <main class="quiz-container">
+            <!-- Score Display -->
+            <div class="score-display">
+                Score: <strong><span id="score">0</span></strong> | 
+                Streak: <strong><span id="streak">0</span></strong> 🔥
+            </div>
+
+            <!-- Loading State -->
+            <div id="loading" class="loading">
+                <span class="spinner"></span>
+                <p>Herding the breeds together...</p>
+            </div>
+
+            <!-- Quiz Content - Hidden until loaded -->
+            <div id="quiz-content" class="hidden">
+                <!-- The mystery dog image -->
+                <div class="quiz-image-container">
+                    <img id="quiz-image" class="quiz-image" src="" alt="Mystery dog - can you guess the breed?">
+                </div>
+
+                <!-- The question -->
+                <p class="quiz-question">What breed is this pup?</p>
+
+                <!-- Answer buttons - will be populated by JavaScript -->
+                <div id="quiz-options" class="quiz-options">
+                    <!-- Buttons inserted here dynamically -->
+                </div>
+
+                <!-- Feedback area - shows after answering -->
+                <div id="feedback-area" class="hidden">
+                    <div id="feedback-message" class="quiz-feedback"></div>
+                    <div id="feedback-image-container" class="feedback-image-container">
+                        <img id="feedback-image" class="feedback-image" src="" alt="">
+                    </div>
+                    <div id="feedback-actions" class="feedback-actions">
+                        <!-- Buttons inserted here based on correct/incorrect -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Error State -->
+            <div id="error-message" class="error-message hidden"></div>
+        </main>
+
+        <nav class="back-nav">
+            <a href="index.html">← Back to Home</a>
+        </nav>
+        <footer class="footnote">
+            <p>*Yes it's a bad pun. We do not apologize.</p>
+        </footer>
+    </div>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>

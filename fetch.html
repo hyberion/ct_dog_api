@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch! 🐕 - Dog API Random Image</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐕 Fetch! 🎾</h1>
+            <p class="tagline">Teaching JavaScript to fetch since... well, today.</p>
+        </header>
+
+        <main>
+            <!-- 
+                STEP 1: Create the HTML elements we'll reference in JavaScript
+                We need:
+                - A button to trigger the fetch
+                - A container to display our fetched image
+                - A loading indicator (good UX practice!)
+            -->
+            <div class="controls">
+                <button id="fetch-btn" class="btn-primary">
+                    🎾 Throw the Ball (Fetch a Dog!)
+                </button>
+            </div>
+
+            <!-- This container will hold our dynamically created image -->
+            <div id="dog-container" class="dog-container">
+                <p class="placeholder-text">
+                    Click the button above and watch the magic happen! ✨
+                </p>
+            </div>
+
+            <!-- Loading spinner - hidden by default -->
+            <div id="loading" class="loading hidden">
+                <span class="spinner"></span>
+                <p>Sniffing out a good boy...</p>
+            </div>
+
+            <!-- Error display - hidden by default -->
+            <div id="error-message" class="error-message hidden"></div>
+        </main>
+
+        <nav class="back-nav">
+            <a href="index.html">← Back to Home</a>
+        </nav>
+    </div>
+
+    <script src="js/fetch.js"></script>
+</body>
+</html>
